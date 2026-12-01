@@ -24,10 +24,9 @@ I like turning messy data into clear answers: clean it, model it, query it, and 
 | Languages | Python, SQL |
 | Data | pandas, PostgreSQL, Parquet |
 | Analysis | Statistics (ICC, bootstrap), exploratory analysis |
-| Visualisation | Power BI (learning) |
+| Visualisation | Power BI | Excel |
 | Other | Git, GitHub, DataGrip, Jupyter |
 
 ## 📫 Contact
 
-- LinkedIn: [TODO: add your LinkedIn link]
-- Email: [TODO: add your email]
+- Email: [kuba.szerszen4@gmail.com]
